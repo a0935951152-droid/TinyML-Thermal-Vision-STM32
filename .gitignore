@@ -1,0 +1,23 @@
+.pio
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+
+# 1. PlatformIO 環境與編譯檔 (絕對要擋掉)
+.pio/
+.vscode/
+
+# 2. Python 暫存與環境檔
+__pycache__/
+*.pyc
+
+# 3. PyTorch 訓練產生的大型檔案與日誌
+runs/
+dataset/
+*.pth
+*.pt
+
+# 4. 其他備份與非 Code 雜項 (根據你的截圖)
+輩分/
+mlx官方/
